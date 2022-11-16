@@ -5,3 +5,23 @@
 [👨‍💻 개발](https://github.com/boostcampwm-2022/Web02-YBYC/wiki/Ground-Rule#-%EA%B0%9C%EB%B0%9C)
 ## 💬 데일리 스크럼
 [👀 1주차 데일리 스크럼](https://github.com/boostcampwm-2022/Web02-YBYC/wiki/%F0%9F%91%80-1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+[🍮 2주차 데일리 스크럼](https://github.com/boostcampwm-2022/Web02-XOXO/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+[3주차 데일리 스크럼]()
+
+[4주차 데일리 스크럼]()
+
+[5주차 데일리 스크럼]()
+
+[6주차 데일리 스크럼]()
+## 스프린트 계획
+[2주차 스프린트 계획]()
+
+[3주차 스프린트 계획]()
+
+[4주차 스프린트 계획]()
+
+[5주차 스프린트 계획]()
+
+[6주차 스프린트 계획]()
