@@ -1,4 +1,7 @@
 ## 📷 XOXO 
+[🎨 Figma](https://www.figma.com/file/K0yjvdx9wh8zgwbCCp0m98/web02-xoxo?node-id=0%3A1&t=vBAEWgvNcUjFYlEv-0)
+
+[📚 Feature List](https://docs.google.com/spreadsheets/d/19JVMr2AGHowl1HzCdbnzN14TpdtCq0ivt8YgI5P9GMg/edit#gid=0)
 ## 📚 그라운드 룰
 [🧑‍🤝‍🧑 공통](https://github.com/boostcampwm-2022/Web02-YBYC/wiki/Ground-Rule#-%EA%B3%B5%ED%86%B5)
 
