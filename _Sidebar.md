@@ -1,4 +1,4 @@
-## 🚊 #신분당선#자만추
+## 📷 XOXO 
 ## 📚 그라운드 룰
 [🧑‍🤝‍🧑 공통](https://github.com/boostcampwm-2022/Web02-YBYC/wiki/Ground-Rule#-%EA%B3%B5%ED%86%B5)
 
