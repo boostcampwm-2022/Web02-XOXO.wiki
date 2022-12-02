@@ -28,3 +28,17 @@
 [5주차 스프린트 계획]()
 
 [6주차 스프린트 계획]()
+
+## 🙇‍♀️ 데모 발표
+
+[1주차 데모 발표]()
+
+[2주차 데모 발표](https://github.com/boostcampwm-2022/Web02-XOXO/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8)
+
+[3주차 데모 발표]()
+
+[4주차 데모 발표](https://github.com/boostcampwm-2022/Web02-XOXO/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8)
+
+[5주차 데모 발표]()
+
+[6주차 데모 발표]()
